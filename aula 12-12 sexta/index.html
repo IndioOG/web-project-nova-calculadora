@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora do iPhone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="calculator">
+        <header id="display">
+            <p>0</p>
+        </header>
+        <section class="buttons">
+            <article id="button__img__grey">
+                <button onclick="buttonImg()" class="button__grey" id="button-img"><img
+                        src="https://img.icons8.com/?size=100&id=bSfZgVs2wppz&format=png&color=FFFFFF" alt=""
+                        height="36px" width="36px"></button>
+                <button onclick="buttonAc()" class="button__grey">AC</button>
+                <button onclick="buttonPr()" class="button__grey">%</button>
+                <button onclick="buttonDiv()" class="button__orange">/</button>
+            </article>
+
+            <article>
+                <button onclick="button7()" class="button__black">7</button>
+                <button onclick="button8()" class="button__black">8</button>
+                <button onclick="button9()" class="button__black">9</button>
+                <button onclick="buttonX()" class="button__orange">X</button>
+            </article>
+            <article>
+
+                <button onclick="button4()" class="button__black">4</button>
+                <button onclick="button5()" class="button__black">5</button>
+                <button onclick="button6()" class="button__black">6</button>
+                <button onclick="buttonSub()" class="button__orange">-</button>
+            </article>
+
+            <article>
+                <button onclick="button1()" class="button__black">1</button>
+                <button onclick="button2()" class="button__black">2</button>
+                <button onclick="button3()" class="button__black">3</button>
+                <button onclick="buttonAdicao()" class="button__orange">+</button>
+            </article>
+
+            <article>
+                <button onclick="buttonOp()" class="button__black">+/_</button>
+                <button onclick="button0()" class="button__black">0</button>
+                <button onclick="buttonVirgula()" class="button__black">,</button>
+                <button onclick="buttonIgual()" class="button__orange">=</button>
+            </article>
+        </section>
+    </div>
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
